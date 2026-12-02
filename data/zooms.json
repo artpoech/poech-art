@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-02",
  "zooms": [
   {
    "code": "CB-01H-Z01",
@@ -61,13 +61,13 @@
    "collection_slug": "radiant-ripples",
    "painting": "Radiant Ripples",
    "painting_code": "CB-01H",
-   "status": "coming",
-   "live_date": "",
-   "page_url": "",
+   "status": "live",
+   "live_date": "2026-12-02 09:01",
+   "page_url": "art/lantern-string/index.html",
    "stores": {
-    "saatchi": "",
-    "displate": "",
-    "artpal": ""
+    "saatchi": "https://www.saatchiart.com/print/Photography-Lantern-String/2895697/14478761/view",
+    "displate": "https://displate.com/displate/11428878",
+    "artpal": "https://www.ArtPal.com/poechartdigital?i=378137-31&r=378137"
    }
   },
   {
