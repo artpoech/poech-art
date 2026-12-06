@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "zooms": [
   {
    "code": "CB-01H-Z01",
@@ -1083,13 +1083,13 @@
    "collection_slug": "calming-ripples",
    "painting": "Calming Ripples",
    "painting_code": "CB-05H",
-   "status": "coming",
-   "live_date": "",
-   "page_url": "",
+   "status": "live",
+   "live_date": "2026-12-06 09:00",
+   "page_url": "art/falling-embers/index.html",
    "stores": {
-    "saatchi": "",
-    "displate": "",
-    "artpal": ""
+    "saatchi": "https://www.saatchiart.com/print/Photography-Falling-Embers/2895697/14478819/view",
+    "displate": "https://displate.com/displate/11453204",
+    "artpal": "https://www.ArtPal.com/poechartdigital?i=378137-36&r=378137"
    }
   },
   {
