@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "zooms": [
   {
    "code": "CB-01H-Z01",
@@ -1593,13 +1593,13 @@
    "collection_slug": "natures-pulse",
    "painting": "Nature's Pulse",
    "painting_code": "CB-07H",
-   "status": "coming",
-   "live_date": "",
-   "page_url": "",
+   "status": "live",
+   "live_date": "2026-12-08 09:00",
+   "page_url": "art/bamboo-arcs/index.html",
    "stores": {
-    "saatchi": "",
-    "displate": "",
-    "artpal": ""
+    "saatchi": "https://www.saatchiart.com/printPhotography-Bamboo-Arcs/2895697/14478831/view",
+    "displate": "https://displate.com/displate/11453218",
+    "artpal": "https://www.ArtPal.com/poechartdigital?i=378137-38&r=378137"
    }
   },
   {
