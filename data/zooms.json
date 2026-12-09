@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "zooms": [
   {
    "code": "CB-01H-Z01",
@@ -1848,13 +1848,13 @@
    "collection_slug": "dynamic-circles",
    "painting": "Dynamic Circles",
    "painting_code": "CB-08H",
-   "status": "coming",
-   "live_date": "",
-   "page_url": "",
+   "status": "live",
+   "live_date": "2026-12-09 09:00",
+   "page_url": "art/mulberry-shingles/index.html",
    "stores": {
-    "saatchi": "",
-    "displate": "",
-    "artpal": ""
+    "saatchi": "https://www.saatchiart.com/print/Photography-Mulberry-Shingles/2895697/14478835/view",
+    "displate": "https://displate.com/displate/11453223",
+    "artpal": "https://www.ArtPal.com/poechartdigital?i=378137-39&r=378137"
    }
   },
   {
